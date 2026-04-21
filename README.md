@@ -4,6 +4,12 @@ An [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) server that 
 
 Built with [rmcp](https://crates.io/crates/rmcp) and communicates over stdio transport.
 
+## In action
+
+![AI coin toss simulation](docs/images/trying-coin-toss.jpg)
+
+*Finally, a large language model that doesn't have to hallucinate its coin flips. 3 Heads, 7 Tails — statistically unfortunate, but at least genuinely random. The coin doesn't care about your temperature setting.*
+
 ## Tools
 
 ### random_integer
